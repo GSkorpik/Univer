@@ -1,21 +1,39 @@
 #include <iostream>
-#include <iomanip>
+#include <climits> 
+#include <cfloat>    
 using namespace std;
 
 int main() {
-    cout << "a..z:"<<endl;
-    for (char c = 'a'; c <= 'z'; ++c)
-        cout << c << " = " << (int)c << " = " << hex << (int)c << dec << endl;
+    cout << "char:"<< endl;
+    cout << "  min = " << (int)CHAR_MIN << endl;
+    cout << "  max = " << (int)CHAR_MAX << endl;
 
-    cout << "0..9:"<<endl;
-    for (char c = '0'; c <= '9'; ++c)
-        cout << c << " = " << (int)c << " = " << hex << (int)c << dec << endl;
+    cout << "short:"<< endl;
+    cout << "  min = " << SHRT_MIN << endl;
+    cout << "  max = " << SHRT_MAX << endl;
 
-    cout << "Other:"<<endl;
-    for (int i = 32; i <= 126; ++i) {
-        if (not((i >= 'a' && i <= 'z') || (i >= '0' && i <= '9'))) {
-            cout << (char)i << " = " << i << " = " << hex << i << dec << endl;
-        }
-    }
+    cout << "int:"<< endl;
+    cout << "  min = " << INT_MIN << endl;
+    cout << "  max = " << INT_MAX << endl;
+
+    cout << "long:"<< endl;
+    cout << "  min = " << LONG_MIN << endl;
+    cout << "  max = " << LONG_MAX << endl;
+
+    cout << "float:"<< endl;
+    cout << "  min = " << FLT_MAX+1 << endl;
+    cout << "  max = " << FLT_MAX << endl;
+
+    cout << "double:"<< endl;
+    cout << "  min = " << DBL_MIN << endl;
+    cout << "  max = " << DBL_MAX << endl;
+
+    cout << "long double:"<< endl;
+    cout << "  min = " << LDBL_MIN << endl;
+    cout << "  max = " << LDBL_MAX << endl;
+
+    cout << "unsigned int:" << endl;
+    cout << "  min = 0" << endl;
+    cout << "  max = " << UINT_MAX << endl;
 
 }
