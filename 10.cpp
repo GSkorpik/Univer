@@ -2,7 +2,7 @@
 #include <iostream>
 #include <cmath>
 using namespace std;
-// ДОДЕЛАТЬ
+
 int main() {
     double x, y;
     cout << "Enter x: "; 
