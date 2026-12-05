@@ -22,3 +22,4 @@ int main() {
     }
     cout << "P(A) = " << P_A << endl;
 }
+
